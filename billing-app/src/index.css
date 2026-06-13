@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 50;
+}
+
+@media print {
+
+  .no-print {
+    display: none !important;
+  }
+
+  /* body {
+    background: white !important;
+  } */
+
+  #print-area {
+    width: 100%;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  table th,
+  table td {
+    border: 1px solid #000;
+    padding: 8px;
+  }
+
+}
+
+@media print {
+
+  /* body {
+    font-size: 10px !important;
+  } */
+
+  /* #print-area {
+    zoom: 0.75;
+  } */
+
+  table {
+    font-size: 10px !important;
+  }
+
+  th,
+  td {
+    padding: 4px !important;
+  }
+
+  h1,
+  h2 {
+    font-size: 14px !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  @page {
+    size: 80mm 120mm;  /* 👈 નાનું page (custom) */
+    margin: 0;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  .print-area {
+    width: 100%;
+  }
+}
